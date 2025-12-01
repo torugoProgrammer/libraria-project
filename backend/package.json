@@ -1,0 +1,19 @@
+{
+  "name": "tesste",
+  "scripts": {
+    "dev": "bun run --hot src/index.ts"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.15.15",
+    "@prisma/adapter-libsql": "^7.0.1",
+    "@prisma/client": "^7.0.1",
+    "@prisma/config": "^7.0.1",
+    "better-sqlite3": "^12.5.0",
+    "csv-parse": "^6.1.0",
+    "hono": "^4.10.7"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "prisma": "^7.0.1"
+  }
+}
